@@ -2,6 +2,10 @@
 
 Protótipo para acompanhar pedidos de compra, fornecedores e movimentações de estoque. A proposta é reunir informações que costumam ficar em planilhas e documentos separados, facilitando a conferência de pedidos e o acompanhamento de pendências. O projeto não foi implantado em definitivo.
 
+## Case: entrada de notas fiscais com IA
+
+Veja [como o Gemini preenche um rascunho e o que a pessoa confere antes de salvar](docs/case-notas-fiscais-com-ia.md), com um exemplo fictício e o resultado observado no teste.
+
 ## O que o projeto mostra
 
 - Painel de acompanhamento de pedidos, com busca e filtros.
