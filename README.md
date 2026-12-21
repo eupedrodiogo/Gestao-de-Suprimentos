@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Gestão de Suprimentos
 
-# Run and deploy your AI Studio app
+Protótipo para acompanhar pedidos de compra, fornecedores e movimentações de estoque. A proposta é reunir informações que costumam ficar em planilhas e documentos separados, facilitando a conferência de pedidos e o acompanhamento de pendências. O projeto não foi implantado em definitivo.
 
-This contains everything you need to run your app locally.
+## O que o projeto mostra
 
-View your app in AI Studio: https://ai.studio/apps/643df670-64a3-444e-87f6-e64cde7a40c4
+- Painel de acompanhamento de pedidos, com busca e filtros.
+- Área de fornecedores e painel de estoque.
+- Fluxo de upload para diferentes tipos de documentos, incluindo notas fiscais.
 
-## Run Locally
+O código da interface está em [`App.tsx`](./App.tsx) e o fluxo de upload, em [`components/UploadModal.tsx`](./components/UploadModal.tsx). O projeto usa React, TypeScript, Vite e Chart.js.
 
-**Prerequisites:**  Node.js
+## Como iniciar localmente
 
+```bash
+git clone https://github.com/eupedrodiogo/Gestao-de-Suprimentos.git
+cd Gestao-de-Suprimentos
+npm ci
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+O Vite usa a porta 3000 por padrão neste projeto. O protótipo foi configurado para injetar a chave do Gemini no código do navegador. **Não coloque uma chave real nesse fluxo nem publique uma versão com chave embutida.** Para habilitar a integração em uma demonstração pública, a chamada ao modelo precisa passar pelo servidor. Use apenas documentos fictícios em testes.
+
+[Portfólio de Pedro Diogo](https://pedrodiogo.com.br/portfolio)
