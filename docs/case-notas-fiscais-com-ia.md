@@ -35,7 +35,7 @@ Uma nota de teste de **Fornecedor Exemplo** (ref. **DEMO-042**) indica 12 caixas
 }
 ```
 
-**O que conferir:** referência, fornecedor, quantidades e valores. Se a data não apareceu na resposta, por exemplo, ela deve ser conferida na nota original e preenchida antes de salvar. Se o total divergir, a pessoa confere a nota e corrige o rascunho antes de confirmar.
+**O que conferir:** referência, fornecedor, quantidades e valores. Se o Gemini não retornar uma data válida, o protótipo pode manter uma data padrão no formulário. Por isso, a pessoa precisa comparar esse campo com a nota original e corrigi-lo antes de salvar. Sinalizar explicitamente campos não extraídos é uma melhoria a validar. Se o total divergir, a pessoa confere a nota e corrige o rascunho antes de confirmar.
 
 ## Resultado observado
 
